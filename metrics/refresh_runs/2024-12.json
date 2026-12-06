@@ -1,9 +1,9 @@
 {
-    "run_timestamp_utc": "2026-11-06T03:48:41.789388Z",
+    "run_timestamp_utc": "2026-12-06T11:36:13.962886Z",
     "target_month": "2024-12-01",
     "total_rows": 4512,
     "counties_count": 47,
-    "git_sha": "826a203",
+    "git_sha": "6128b20",
     "source_latencies": {
         "chirps": "~3 seconds (simulated)",
         "era5": "~5 seconds (simulated)"
